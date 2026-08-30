@@ -129,13 +129,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    if (scanner_data_ready) {
-      //hello
-      scanner_data_ready = 0;
-      HAL_UART_Transmit(&huart1, scanner_data, scanner_data_len, 100);
-      HAL_UART_Transmit(&huart1, (uint8_t *)"\r\n", 2, 100);
-      HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
-    }
+    
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
